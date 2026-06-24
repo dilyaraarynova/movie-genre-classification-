@@ -1,0 +1,39 @@
+# Dataset & large data files
+filtered_broad_genre_dataset/
+Dataset/
+*.txt
+train_data.txt
+train_data2.txt
+
+# Logs & monitoring
+inference_log.jsonl
+
+# Model checkpoints (model is on HuggingFace)
+distilbert-base-uncased-movie-genre-classificationX/
+*.pt
+*.bin
+*.safetensors
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environments
+.env
+.venv
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
